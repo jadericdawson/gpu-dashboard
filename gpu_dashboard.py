@@ -2,6 +2,8 @@
 """
 gpu_dashboard.py — Live GPU monitor with a beautiful terminal UI.
 
+Author: Jade Dawson (github.com/jadericdawson)
+
 Supports local and remote (SSH) NVIDIA GPUs.
 Run with no arguments for interactive setup, or pass flags directly.
 
